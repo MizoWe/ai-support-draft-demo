@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hearth &amp; Grain Support Inbox: AI draft replies</title>
+  <meta name="description" content="Support inbox where Claude drafts replies from the store's refund policy and the agent edits before sending.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23c2410c'/><text x='16' y='22' font-size='16' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'>H</text></svg>">
+</head>
+<body>
+  <!-- Login -->
+  <section id="login" class="login" hidden>
+    <form id="loginForm" class="login-card" novalidate>
+      <div class="brand"><span class="logo">H</span> Hearth &amp; Grain <span class="tag">Support</span></div>
+      <h1>Agent sign-in</h1>
+      <p class="muted">Only signed-in agents can ask the AI for a draft.</p>
+      <label>Your name <input name="name" autocomplete="name" required value="Maksim"></label>
+      <label>Password <input name="password" type="password" autocomplete="current-password" required placeholder="demo"></label>
+      <p id="loginError" class="error" role="alert"></p>
+      <button class="btn primary" type="submit">Sign in</button>
+    </form>
+  </section>
+
+  <!-- App -->
+  <div id="app" class="app" hidden>
+    <header class="top">
+      <div class="brand"><span class="logo">H</span> Hearth &amp; Grain <span class="tag">Support</span></div>
+      <div class="top-right">
+        <span id="aiStatus" class="pill"></span>
+        <span id="agentName" class="agent"></span>
+        <button id="logout" class="btn ghost small" type="button">Log out</button>
+      </div>
+    </header>
+
+    <main class="cols">
+      <aside class="inbox" aria-label="Inbox">
+        <h2>Inbox <span id="openCount" class="count"></span></h2>
+        <ul id="ticketList"></ul>
+      </aside>
+
+      <section class="thread" aria-live="polite">
+        <div id="ticketView"></div>
+
+        <div class="composer">
+          <div class="composer-head">
+            <h3>Your reply</h3>
+            <button id="draftBtn" class="btn ai" type="button">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8zM19 14l.9 2.6 2.6.9-2.6.9L19 21l-.9-2.6-2.6-.9 2.6-.9z"/></svg>
+              <span>Draft reply</span>
+            </button>
+          </div>
+          <div id="coverage" class="coverage" hidden></div>
+          <textarea id="reply" rows="9" aria-label="Reply to the customer" placeholder="Write a reply, or press Draft reply and edit what the AI suggests."></textarea>
+          <div id="agentNote" class="agent-note" hidden></div>
+          <div class="composer-foot">
+            <span class="muted small-text">Nothing is sent automatically. You review every word.</span>
+            <button id="sendBtn" class="btn primary" type="button">Send reply</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="policy" aria-label="Refund policy">
+        <h2>Refund policy</h2>
+        <p class="muted small-text">The AI answers only from this page. Sentences it used are highlighted.</p>
+        <div id="policyText" class="policy-text"></div>
+      </aside>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
