@@ -1,0 +1,42 @@
+[
+  {
+    "id": "T-1042",
+    "customer": "Laura Bennett",
+    "order": "#58213",
+    "subject": "Cracked mixing bowl",
+    "received": "09:14",
+    "body": "Hi, my ceramic mixing bowl arrived today with a big crack down the side. It was a gift for my sister so I'm pretty disappointed. Can you send another one? I attached a photo. The bowl was 19 EUR."
+  },
+  {
+    "id": "T-1043",
+    "customer": "Marco Ruiz",
+    "order": "#58190",
+    "subject": "Devolución de un cuchillo",
+    "received": "09:32",
+    "body": "Hola, compré un cuchillo de chef hace una semana. Lo usé dos veces pero no me gusta cómo se siente en la mano. ¿Puedo devolverlo y recibir el dinero?"
+  },
+  {
+    "id": "T-1044",
+    "customer": "Priya Shah",
+    "order": "#57744",
+    "subject": "Where is my refund?",
+    "received": "10:05",
+    "body": "I sent back the cast iron pan with your prepaid label and you got it on Monday. When will I see the money? Will it be the full 64 EUR?"
+  },
+  {
+    "id": "T-1045",
+    "customer": "Tom Keller",
+    "order": "#58302",
+    "subject": "Price dropped after I bought",
+    "received": "10:41",
+    "body": "I bought the oak serving board for 49 EUR on Friday and today it's on sale for 39 EUR. Can you refund me the difference? I don't want to send it back."
+  },
+  {
+    "id": "T-1046",
+    "customer": "Anna Novak",
+    "order": "#58011",
+    "subject": "Parcel stuck",
+    "received": "11:20",
+    "body": "My order has said 'in transit' for almost three weeks now and nothing changes in tracking. What can I do?"
+  }
+]
